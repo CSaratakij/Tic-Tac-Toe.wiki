@@ -3,6 +3,7 @@ Date: _April 28, 2016_
 
 ####Features:
 - Added Click Sound.
+- Added Main Menu.
 - Added Local Multiplayer (Player vs Player)
 
 
